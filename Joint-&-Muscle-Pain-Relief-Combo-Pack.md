@@ -18,7 +18,7 @@ When Vata pushes into the joints, mobility decreases. When Pitta heats the muscl
 
 ## Why a Holistic Combo Pack Works Better Than One Remedy
 
-You may find temporary ease using a single herb or oil, but a synergistic approach targets the root. A combo pack designed for** [muscle joint pain relief](https://lakeayurveda.com/muscles-joint-pain/)** works on three levels:
+You may find temporary ease using a single herb or oil, but a synergistic approach targets the root. A combo pack designed for **[muscle joint pain relief](https://lakeayurveda.com/muscles-joint-pain/)** works on three levels:
 
 1. Internal strength-building – supporting bone, muscle, and connective tissue
 
